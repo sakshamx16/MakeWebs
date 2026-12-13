@@ -17,7 +17,7 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onOpenDemo }
             Live Interactive Demos
           </div>
           <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">
-            Explore 4 Real Demo Websites
+            Explore Real Demo Websites
           </h2>
           <p className="text-neutral-300 text-sm sm:text-base leading-relaxed">
             Click any demo to open the full website experience. Test real menus, package filters, photo galleries, and WhatsApp order flows just like your customers would.
