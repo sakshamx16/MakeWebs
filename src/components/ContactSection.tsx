@@ -33,6 +33,7 @@ export const ContactSection: React.FC = () => {
     'Coaching & Tuition Institute',
     'Boutique & Fashion Store',
     'Sweet Shop & Confectionery',
+    'Event Planner',
     'Other Local Business',
   ];
 
