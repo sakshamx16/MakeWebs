@@ -26,6 +26,7 @@ import heroMockupImg from '../assets/images/hero_agency_preview_1790712381913.jp
 import urbanBitesHeroImg from '../assets/images/urban_bites_hero_1790773482644.jpg';
 import royalSweetsHeroImg from '../assets/images/royal_sweets_hero_1790773496646.jpg';
 import veloraStudioHeroImg from '../assets/images/velora_studio_hero_1790773508755.jpg';
+import aureliaEventsHeroImg from '../assets/images/aurelia_events_hero_1797147968193.jpg';
 
 export interface AgencyInfo {
   name: string;
@@ -57,7 +58,7 @@ export interface PortfolioProject {
   id: string;
   name: string;
   category: string;
-  categorySlug: 'restaurant' | 'bakery' | 'fitness' | 'salon' | 'education' | 'retail';
+  categorySlug: 'restaurant' | 'bakery' | 'fitness' | 'salon' | 'education' | 'retail' | 'events';
   shortDesc: string;
   fullDesc: string;
   features: string[];
@@ -71,6 +72,7 @@ export interface PricingPlan {
   id: string;
   tier: string;
   price: string;
+  priceSuffix?: string;
   priceNote: string;
   description: string;
   popular?: boolean;
@@ -343,6 +345,26 @@ export const portfolioProjects: PortfolioProject[] = [
     whatsappDemoMessage:
       "I saw the Velora Studio salon demo on your website. I would like to discuss a website for my salon/spa.",
   },
+  {
+    id: "aurelia-events",
+    name: "Aurelia Events",
+    category: "Wedding & Corporate Event Planner",
+    categorySlug: "events",
+    shortDesc:
+      "Editorial luxury event planning studio with categorized wedding & corporate packages, interactive decor add-on cart, and date inquiry flow.",
+    fullDesc:
+      "Built for wedding planners, corporate gala organizers, and celebration designers. Clients can filter packages by occasion, add lighting or floral decor add-ons to their event cart, and submit date, guest count, and venue details directly on WhatsApp.",
+    features: [
+      "Weddings, corporate & milestone package catalog",
+      "Interactive package & decor add-on cart",
+      "Curated past event photography showcase",
+      "Event date & guest count WhatsApp quote form",
+    ],
+    image: aureliaEventsHeroImg,
+    isDemo: true,
+    whatsappDemoMessage:
+      "Hi! I saw the Aurelia Events planner demo on your website. I would like to discuss a website for my event planning business.",
+  },
 ];
 
 // ------------------------------------------------------------------------------
@@ -460,6 +482,7 @@ export const pricingPlans: PricingPlan[] = [
     id: "starter",
     tier: "STARTER",
     price: "₹4,999",
+    priceSuffix: "+ Domain Charges",
     priceNote: "One-time setup · Affordable entry",
     description:
       "Ideal for small local shops, tutors, and boutiques needing a clean, professional online identity.",
@@ -476,12 +499,13 @@ export const pricingPlans: PricingPlan[] = [
     ],
     ctaText: "Choose Starter",
     whatsappInquiryText:
-      "I am interested in the STARTER website package (₹4,999). Can we discuss details for my business?",
+      "Hi! I am interested in the STARTER website package (₹4,999 + Domain Charges). Can we discuss details for my business?",
   },
   {
     id: "business",
     tier: "BUSINESS",
     price: "₹9,999",
+    priceSuffix: "+ Domain Charges",
     priceNote: "Most popular for restaurants, cafes & salons",
     description:
       "The complete package for cafes, restaurants, bakeries, and salons wanting digital menus & direct ordering.",
@@ -499,12 +523,13 @@ export const pricingPlans: PricingPlan[] = [
     ],
     ctaText: "Choose Business",
     whatsappInquiryText:
-      "I am interested in the BUSINESS website package (₹9,999). Can we discuss details for my business?",
+      "Hi! I am interested in the BUSINESS website package (₹9,999 + Domain Charges). Can we discuss details for my business?",
   },
   {
     id: "premium",
     tier: "PREMIUM",
     price: "₹18,999",
+    priceSuffix: "+ Domain Charges",
     priceNote: "For established brands & multi-location businesses",
     description:
       "Advanced custom features, priority delivery, and custom integrations tailored to your exact workflow.",
@@ -521,7 +546,7 @@ export const pricingPlans: PricingPlan[] = [
     ],
     ctaText: "Choose Premium",
     whatsappInquiryText:
-      "I am interested in the PREMIUM website package (₹18,999). Can we discuss details for my business?",
+      "Hi! I am interested in the PREMIUM website package (₹18,999 + Domain Charges). Can we discuss details for my business?",
   },
 ];
 

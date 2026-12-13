@@ -17,15 +17,15 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onOpenDemo }
             Live Interactive Demos
           </div>
           <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">
-            Explore 3 Real Demo Websites
+            Explore 4 Real Demo Websites
           </h2>
           <p className="text-neutral-300 text-sm sm:text-base leading-relaxed">
-            Click any demo to open the full website experience. Test real menus, category filters, photo galleries, and WhatsApp order flows just like your customers would.
+            Click any demo to open the full website experience. Test real menus, package filters, photo galleries, and WhatsApp order flows just like your customers would.
           </p>
         </div>
 
-        {/* The 3 Core Projects Grid */}
-        <div className="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 text-left">
+        {/* The 4 Core Projects Grid (Balanced 2x2) */}
+        <div className="mt-14 grid grid-cols-1 md:grid-cols-2 gap-8 text-left">
           {portfolioProjects.map((project) => (
             <div
               key={project.id}
@@ -109,7 +109,7 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onOpenDemo }
             <span>Customized for Your Business</span>
           </div>
           <p className="text-xs text-neutral-300 leading-relaxed">
-            Want to see how your store, restaurant, or salon will look? Send us your business name and menu/products on WhatsApp, and we will prepare a customized live preview for you this week.
+            Want to see how your store, restaurant, salon, or event planning business will look? Send us your business name and menu/packages on WhatsApp, and we will prepare a customized live preview for you this week.
           </p>
           <div className="mt-4">
             <a

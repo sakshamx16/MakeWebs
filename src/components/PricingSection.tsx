@@ -52,10 +52,15 @@ export const PricingSection: React.FC = () => {
                     </span>
                   </div>
 
-                  <div className="mt-4 flex items-baseline gap-1">
+                  <div className="mt-4 flex flex-wrap items-baseline gap-x-2 gap-y-1">
                     <span className="text-3xl sm:text-4xl font-extrabold text-white font-mono tabular-nums">
                       {plan.price}
                     </span>
+                    {plan.priceSuffix && (
+                      <span className="text-xs sm:text-sm font-semibold text-emerald-400">
+                        {plan.priceSuffix}
+                      </span>
+                    )}
                     <span className="text-xs text-neutral-400">/ project</span>
                   </div>
 

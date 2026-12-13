@@ -21,8 +21,9 @@ import { FloatingWhatsApp } from './components/FloatingWhatsApp';
 import { UrbanBitesDemo } from './demos/urban-bites/UrbanBitesDemo';
 import { RoyalSweetsDemo } from './demos/royal-sweets/RoyalSweetsDemo';
 import { VeloraStudioDemo } from './demos/velora-studio/VeloraStudioDemo';
+import { AureliaEventsDemo } from './demos/aurelia-events/AureliaEventsDemo';
 
-type ActiveDemoType = 'urban-bites' | 'royal-sweets' | 'velora-studio' | null;
+type ActiveDemoType = 'urban-bites' | 'royal-sweets' | 'velora-studio' | 'aurelia-events' | null;
 
 export default function App() {
   const [activeDemo, setActiveDemo] = useState<ActiveDemoType>(null);
@@ -40,12 +41,16 @@ export default function App() {
       } else if (hash === '#demo-velora-studio' || hash === '#velora-studio') {
         setActiveDemo('velora-studio');
         window.scrollTo({ top: 0, behavior: 'instant' });
+      } else if (hash === '#demo-aurelia-events' || hash === '#aurelia-events') {
+        setActiveDemo('aurelia-events');
+        window.scrollTo({ top: 0, behavior: 'instant' });
       } else if (
         activeDemo &&
         !hash.startsWith('#demo-') &&
         !hash.startsWith('#ub-') &&
         !hash.startsWith('#rs-') &&
-        !hash.startsWith('#vs-')
+        !hash.startsWith('#vs-') &&
+        !hash.startsWith('#ae-')
       ) {
         setActiveDemo(null);
       }
@@ -57,7 +62,12 @@ export default function App() {
   }, [activeDemo]);
 
   const handleOpenDemo = (demoId: string) => {
-    if (demoId === 'urban-bites' || demoId === 'royal-sweets' || demoId === 'velora-studio') {
+    if (
+      demoId === 'urban-bites' ||
+      demoId === 'royal-sweets' ||
+      demoId === 'velora-studio' ||
+      demoId === 'aurelia-events'
+    ) {
       setActiveDemo(demoId);
       window.location.hash = `#demo-${demoId}`;
       window.scrollTo({ top: 0, behavior: 'instant' });
@@ -88,6 +98,10 @@ export default function App() {
     return <VeloraStudioDemo onBack={handleBackToAgency} />;
   }
 
+  if (activeDemo === 'aurelia-events') {
+    return <AureliaEventsDemo onBack={handleBackToAgency} />;
+  }
+
   return (
     <div className="min-h-screen bg-neutral-950 text-neutral-100 flex flex-col font-sans selection:bg-emerald-500 selection:text-white">
       {/* Sticky Top Navbar */}
@@ -107,7 +121,7 @@ export default function App() {
         {/* 4. Restaurant & Direct Customer Ordering Feature */}
         <DirectOrderingSection />
 
-        {/* 5. Our Work / Demo Showcase (Only 3 high-quality demos) */}
+        {/* 5. Our Work / Demo Showcase (4 high-quality demos) */}
         <PortfolioSection onOpenDemo={handleOpenDemo} />
 
         {/* 6. Why Choose Us */}
