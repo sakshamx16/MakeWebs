@@ -78,7 +78,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenContactForm }) => {
               title="Call us directly"
             >
               <Phone className="w-3.5 h-3.5 text-neutral-400" />
-              <span className="hidden xl:inline">{agencyInfo.whatsappDisplayNumber}</span>
+              <span className="hidden xl:inline">{agencyInfo.phoneNumber}</span>
             </a>
 
             <a
@@ -150,7 +150,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenContactForm }) => {
                 href={`tel:${agencyInfo.phoneNumber.replace(/[^0-9+]/g, '')}`}
                 className="text-neutral-200 font-medium hover:text-emerald-400"
               >
-                {agencyInfo.whatsappDisplayNumber}
+                {agencyInfo.phoneNumber}
               </a>
             </div>
           </div>

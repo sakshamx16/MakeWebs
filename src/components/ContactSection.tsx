@@ -236,7 +236,7 @@ export const ContactSection: React.FC = () => {
               {/* Working hours indicator */}
               <div className="pt-3 border-t border-neutral-800/80 flex items-center gap-2 text-xs text-neutral-400">
                 <Clock className="w-4 h-4 text-emerald-400" />
-                <span>Available Mon–Sat: 9:00 AM – 8:00 PM</span>
+                <span>Available Mon - Sun: 9:00 AM – 8:00 PM</span>
               </div>
             </div>
           </div>

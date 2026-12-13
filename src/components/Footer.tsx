@@ -162,7 +162,7 @@ export const Footer: React.FC = () => {
                 </div>
               ) : null}
               <div className="pt-1 text-[11px] text-neutral-400">
-                Mon–Sat: 9:00 AM – 8:00 PM
+                Mon - Sun: 9:00 AM – 8:00 PM
               </div>
             </div>
           </div>

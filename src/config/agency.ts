@@ -117,7 +117,7 @@ export const agencyInfo: AgencyInfo = {
   // Formatted string to display to human visitors
   whatsappDisplayNumber: "+91 96937 99573",
   
-  phoneNumber: "+91 96937 99573",
+  phoneNumber: "+91 76545 20026",
   
   email: "makewebs4u@gmail.com",
   
