@@ -174,8 +174,9 @@ export const ContactSection: React.FC = () => {
                   </div>
                   <div>
                     <div className="text-[11px] text-neutral-400">WhatsApp (Recommended)</div>
-                    <div className="text-xs sm:text-sm font-semibold text-white group-hover:text-emerald-300">
-                      {agencyInfo.whatsappDisplayNumber}
+                    <div className="text-xs sm:text-sm font-semibold text-white group-hover:text-emerald-300 flex flex-wrap items-baseline gap-x-1.5">
+                      <span>{agencyInfo.whatsappDisplayNumber}</span>
+                      <span className="text-xs font-medium text-neutral-400">· {agencyInfo.whatsappContactName}</span>
                     </div>
                   </div>
                 </a>
@@ -190,8 +191,9 @@ export const ContactSection: React.FC = () => {
                   </div>
                   <div>
                     <div className="text-[11px] text-neutral-400">Direct Phone</div>
-                    <div className="text-xs sm:text-sm font-semibold text-white group-hover:text-emerald-300">
-                      {agencyInfo.phoneNumber}
+                    <div className="text-xs sm:text-sm font-semibold text-white group-hover:text-emerald-300 flex flex-wrap items-baseline gap-x-1.5">
+                      <span>{agencyInfo.phoneNumber}</span>
+                      <span className="text-xs font-medium text-neutral-400">· {agencyInfo.phoneContactName}</span>
                     </div>
                   </div>
                 </a>

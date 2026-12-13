@@ -36,7 +36,9 @@ export interface AgencyInfo {
   city: string;
   whatsappNumber: string; // Digits only, including country code (e.g., "919876543210")
   whatsappDisplayNumber: string;
+  whatsappContactName: string;
   phoneNumber: string;
+  phoneContactName: string;
   email: string;
   instagramHandle: string;
   instagramUrl: string;
@@ -116,8 +118,10 @@ export const agencyInfo: AgencyInfo = {
   
   // Formatted string to display to human visitors
   whatsappDisplayNumber: "+91 96937 99573",
+  whatsappContactName: "SAKSHAM KUMAR",
   
   phoneNumber: "+91 76545 20026",
+  phoneContactName: "MAYANK RAJ",
   
   email: "makewebs4u@gmail.com",
   
