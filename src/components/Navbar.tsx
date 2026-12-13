@@ -50,9 +50,9 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenContactForm }) => {
             aria-label={`${agencyInfo.name} Home`}
           >
             <img
-              src="/assets/makewebs-logo.png"
-              alt="MakeWebs - Build. Connect. Grow."
-              className="h-10 sm:h-11 w-auto object-contain rounded-lg bg-white p-0.5 shadow-sm ring-1 ring-white/15 group-hover:ring-emerald-400/60 transition-all shrink-0"
+              src="/assets/makewebs-mw-logo.png"
+              alt={`${agencyInfo.name} logo`}
+              className="h-10 sm:h-11 w-auto object-contain rounded-lg bg-[#000103] p-1 shadow-sm ring-1 ring-white/10 group-hover:ring-cyan-400/50 transition-all shrink-0"
             />
             <span className="font-bold text-base sm:text-lg tracking-tight text-white group-hover:text-emerald-400 transition-colors">
               {agencyInfo.name}

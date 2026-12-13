@@ -21,9 +21,9 @@ export const Footer: React.FC = () => {
           <div className="lg:col-span-2 space-y-4">
             <a href="#" className="inline-flex items-center gap-3 text-white font-bold text-lg tracking-tight group focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 rounded-lg">
               <img
-                src="/assets/makewebs-logo.png"
-                alt="MakeWebs - Build. Connect. Grow."
-                className="h-14 w-auto object-contain rounded-xl bg-white p-0.5 shadow-md ring-1 ring-white/15 shrink-0"
+                src="/assets/makewebs-mw-logo.png"
+                alt={`${agencyInfo.name} logo`}
+                className="h-12 w-auto object-contain rounded-xl bg-[#000103] p-1 shadow-md ring-1 ring-white/10 group-hover:ring-cyan-400/50 transition-all shrink-0"
               />
               <span className="group-hover:text-emerald-400 transition-colors">{agencyInfo.name}</span>
             </a>
