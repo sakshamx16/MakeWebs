@@ -8,7 +8,7 @@ interface PortfolioSectionProps {
 
 export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onOpenDemo }) => {
   return (
-    <section id="work" className="py-24 bg-neutral-950 relative scroll-mt-12">
+    <section id="work" className="py-20 bg-neutral-950 border-t border-neutral-900 relative scroll-mt-14">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}

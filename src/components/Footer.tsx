@@ -19,11 +19,13 @@ export const Footer: React.FC = () => {
           
           {/* Column 1: Agency Brand & Mission */}
           <div className="lg:col-span-2 space-y-4">
-            <a href="#" className="flex items-center gap-2 text-white font-bold text-lg tracking-tight">
-              <div className="w-7 h-7 rounded-md bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-bold text-xs">
-                {agencyInfo.name.charAt(0) || 'A'}
-              </div>
-              <span>{agencyInfo.name}</span>
+            <a href="#" className="inline-flex items-center gap-3 text-white font-bold text-lg tracking-tight group focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 rounded-lg">
+              <img
+                src="/assets/makewebs-logo.png"
+                alt="MakeWebs - Build. Connect. Grow."
+                className="h-14 w-auto object-contain rounded-xl bg-white p-0.5 shadow-md ring-1 ring-white/15 shrink-0"
+              />
+              <span className="group-hover:text-emerald-400 transition-colors">{agencyInfo.name}</span>
             </a>
 
             <p className="text-xs text-neutral-400 max-w-sm leading-relaxed">

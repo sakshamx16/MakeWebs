@@ -109,10 +109,13 @@ export default function App() {
 
       {/* Main Page Content */}
       <main className="flex-1">
-        {/* 1. Hero Section with device preview */}
+        {/* 1. Full-width Hero Section */}
         <Hero />
 
-        {/* 2. Trust & Value Proposition */}
+        {/* 2. Explore 4 Real Demo Websites */}
+        <PortfolioSection onOpenDemo={handleOpenDemo} />
+
+        {/* 3. Trust & Value Proposition */}
         <TrustValue />
 
         {/* 3. Core Services Grid */}
@@ -121,10 +124,7 @@ export default function App() {
         {/* 4. Restaurant & Direct Customer Ordering Feature */}
         <DirectOrderingSection />
 
-        {/* 5. Our Work / Demo Showcase (4 high-quality demos) */}
-        <PortfolioSection onOpenDemo={handleOpenDemo} />
-
-        {/* 6. Why Choose Us */}
+        {/* 5. Why Choose Us */}
         <WhyChooseUs />
 
         {/* 7. 5-Step Process */}

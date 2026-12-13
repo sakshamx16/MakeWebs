@@ -37,21 +37,23 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenContactForm }) => {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-200 ${
         isScrolled
-          ? 'bg-neutral-950/90 backdrop-blur-md border-b border-neutral-800/80 py-3 shadow-lg shadow-black/20'
-          : 'bg-neutral-950/60 backdrop-blur-sm border-b border-neutral-800/30 py-4'
+          ? 'bg-neutral-950/90 backdrop-blur-md border-b border-neutral-800/80 py-2 shadow-lg shadow-black/20'
+          : 'bg-neutral-950/60 backdrop-blur-sm border-b border-neutral-800/30 py-3'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
-          {/* Zone 1: Single element Brand Wordmark (Per Frontend Design Top Bar Contract) */}
+          {/* Zone 1: Brand Logo */}
           <a
             href="#"
-            className="flex items-center gap-2 group text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 rounded-sm"
+            className="flex items-center gap-2.5 group text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 rounded-sm shrink-0"
             aria-label={`${agencyInfo.name} Home`}
           >
-            <div className="w-8 h-8 rounded-lg bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-bold text-sm tracking-wider group-hover:border-emerald-400 transition-colors">
-              {agencyInfo.name.charAt(0) || 'A'}
-            </div>
+            <img
+              src="/assets/makewebs-logo.png"
+              alt="MakeWebs - Build. Connect. Grow."
+              className="h-10 sm:h-11 w-auto object-contain rounded-lg bg-white p-0.5 shadow-sm ring-1 ring-white/15 group-hover:ring-emerald-400/60 transition-all shrink-0"
+            />
             <span className="font-bold text-base sm:text-lg tracking-tight text-white group-hover:text-emerald-400 transition-colors">
               {agencyInfo.name}
             </span>
